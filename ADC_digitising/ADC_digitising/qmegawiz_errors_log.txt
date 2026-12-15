@@ -1,0 +1,10 @@
+
+
+C:/Users/stink/Sceneraio W/ADC_digitising/ADC_digitising/PLL800kHz.v
+
+Dec 14 03PM:01:19>: Error in CNX file format.
+
+Error messages are listed in file
+C:/Users/stink/Sceneraio W/ADC_digitising/ADC_digitising/PLL800kHz.cnxerr.
+
+Can't create the custom megafunction variation file(s)

@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Mon Dec 04 21:50:29 2023
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ADC_digitising
+Top-level Entity Name : ADC_digitising
+Family : Cyclone IV E
+Total logic elements : 849
+    Total combinational functions : 557
+    Dedicated logic registers : 631
+Total registers : 631
+Total pins : 5
+Total virtual pins : 0
+Total memory bits : 49,152
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1

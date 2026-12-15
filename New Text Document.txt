@@ -1,0 +1,12 @@
+Sampling frequency :44.1kHz
+
+Filtering required
+
+Removed high frequency hum (bandstop filter)
+
+the output was passed through a high pass amp 
+so a low pass amp is needed at 0.325 (2,281.1Hz)
+
+High freq hum 0.357 ( 2,505Hz) to 0.367 (2,575Hz) normalised frequency
+
+100000

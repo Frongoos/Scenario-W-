@@ -1,0 +1,57 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "bit7",
+					"strict" : false
+				},
+				{
+					"name" : "bit6",
+					"strict" : false
+				},
+				{
+					"name" : "bit5",
+					"strict" : false
+				},
+				{
+					"name" : "bit4",
+					"strict" : false
+				},
+				{
+					"name" : "bit3",
+					"strict" : false
+				},
+				{
+					"name" : "bit2",
+					"strict" : false
+				},
+				{
+					"name" : "bit1",
+					"strict" : false
+				},
+				{
+					"name" : "bit0",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tms",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tck",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdi",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdo",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
