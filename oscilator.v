@@ -11,7 +11,7 @@ parameter LUT_length2x = LUT_length*2;
 parameter LUT_length3x = LUT_length*3;
 parameter LUT_length4x = LUT_length*4;
 
-parameter prescale 
+parameter prescale =12;
 
  reg[11:0] LUT[0:LUT_length-1];
 
@@ -48,11 +48,12 @@ LUT[ 24 ] = 12'b000001000000;
 
 end
 always @(posedge clk) begin
-    if (t >= LUT_length4x - 1)
-         t <= 12'd0;
-    else
-        t <= t + 12'd1;
 
+
+    t = t+12'd12;
+    if (t >= LUT_length4x - 1) begin
+         t = 12'd0;
+    end
     if (t < LUT_length) begin
          osc_output <= LUT[t];
     
