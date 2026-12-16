@@ -10,10 +10,11 @@ def decimal_to_fp(value,width,decimal):
     if intval < 0:
         intval = (1 << width) + intval
     return(format(intval, f'0{width}b'))
-
-t= 0.0
-i =0
+resolution = 25
+i=0
+t=0
+t_increment = ((math.pi)/2)/resolution
 while t< (math.pi*0.5):
-    print("assign LUT[",i,"] = 12'b",decimal_to_fp(math.sin(t),12,6),";")
-    t+=0.07853981633
+    print("LUT[",i,"] = 12'b"+str(decimal_to_fp(math.sin(t),12,6))+";")
+    t+=t_increment
     i+=1
